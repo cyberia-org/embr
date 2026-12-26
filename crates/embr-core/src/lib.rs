@@ -280,10 +280,7 @@ mod tests {
     #[test]
     fn survival_challenge_wraps_deterministically() {
         assert_eq!(survival_challenge(0), CHALLENGES[0]);
-        assert_eq!(
-            survival_challenge(CHALLENGES.len() as u32),
-            CHALLENGES[0]
-        );
+        assert_eq!(survival_challenge(CHALLENGES.len() as u32), CHALLENGES[0]);
         assert_eq!(survival_challenge(3), CHALLENGES[3]);
     }
 
